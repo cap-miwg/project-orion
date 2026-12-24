@@ -1,28 +1,30 @@
+![Project ORION. One network. Every mission.](assets/img/share.png)
+
 # Project ORION
 
 > **One network. Every mission.** A standardized network architecture for Civil Air Patrol field operations.
 
 **Live site:** https://cap-miwg.github.io/project-orion/
 
-This repository hosts the public website for Project ORION, an architecture of standardized, modular communications kits — Core, Trailer, Base, Fleet, Air — that connect every trailer, mission base, vehicle, aircraft, and field team under one logical fabric.
+This repository hosts the public website for Project ORION, an architecture of standardized, modular communications kits (Core, Trailer, Base, Fleet and Air) that connect every trailer, mission base, vehicle, aircraft, and field team under one logical fabric.
 
-The site exists to make the program legible to sponsors, partner agencies, and other CAP Wings considering adoption.
+ORION won the Gold Award in the 2025 General Mark Smith Innovation Competition. The site exists to make the program legible to sponsors, partner agencies, and other CAP Wings considering adoption.
 
 ## What you'll find here
 
 | Page | What it covers |
 | --- | --- |
 | **[Overview](https://cap-miwg.github.io/project-orion/)** | Premise, the five kits at a glance, principles, path forward |
-| **[The Kits](https://cap-miwg.github.io/project-orion/kits/)** | One page per kit — purpose, metrics, Bill of Materials, add-ons, contact |
+| **[The Kits](https://cap-miwg.github.io/project-orion/kits/)** | One page per kit: purpose, metrics, Bill of Materials, add-ons, contact |
 | **[Architecture](https://cap-miwg.github.io/project-orion/architecture.html)** | Federation topology, IP plan, dial plan, TAK federation, maturity, open questions |
-| **[Calculator](https://cap-miwg.github.io/project-orion/calculator.html)** | Interactive cost estimator — pick kits + add-ons, see one-time and recurring totals |
+| **[Calculator](https://cap-miwg.github.io/project-orion/calculator.html)** | Interactive cost estimator: pick kits + add-ons, see one-time and recurring totals |
 | **[Downloads](https://cap-miwg.github.io/project-orion/downloads.html)** | Master brochure + per-kit brochures, PDF and HTML |
 
 ## Tech notes
 
 Static HTML + CSS + vanilla JavaScript. No build step, no framework, no SaaS lock-in. Hosted on GitHub Pages directly from `main` at the repository root.
 
-The design system mirrors the print brochures — navy/yellow/silver palette, Orion-constellation motif, Poppins + JetBrains Mono — and is fully responsive from ~360 px phone width up to large desktop.
+The design system mirrors the print brochures (navy, yellow and silver, the Orion constellation, Poppins and JetBrains Mono) and is fully responsive from ~360 px phone width up to large desktop.
 
 **Editing the calculator:** all pricing lives at the top of [`assets/js/calculator.js`](assets/js/calculator.js) in a single `KITS` array. Update the numbers; the live totals and "max N" caps stay consistent.
 
@@ -48,6 +50,7 @@ The design system mirrors the print brochures — navy/yellow/silver palette, Or
 ├── assets/
 │   ├── css/main.css        Shared design-system stylesheet
 │   ├── img/favicon.svg     Orion-constellation favicon
+│   ├── img/share.png       Picture shown when a page is shared
 │   └── js/
 │       ├── nav.js          Mobile-nav toggle + active-link highlight
 │       └── calculator.js   Calculator pricing data + live totals
@@ -58,10 +61,10 @@ The design system mirrors the print brochures — navy/yellow/silver palette, Or
 
 ## Contact
 
-**SMSgt Luke Bunge, CAP** — Director of Information Technology, Michigan Wing
+**SMSgt Luke Bunge, CAP**, Director of Information Technology, Michigan Wing
 [luke.bunge@miwg.cap.gov](mailto:luke.bunge@miwg.cap.gov)
 
-To support a build, fund a kit, or replicate ORION at another Wing — reach out.
+To support a build, fund a kit, or replicate ORION at another Wing, reach out.
 
 ---
 
